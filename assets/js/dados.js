@@ -7,8 +7,8 @@
 window.VR = {
   loja: {
     nome: "VR Moreira",
-    // Número da logo oficial (PDF) e da sacola. O post "Entrou na Black" mostra
-    // 98120-7048: confirmar com a dona qual é o certo.
+    // Confirmado pelo Pedro em 04/12/2026 (é o da logo oficial). O post "Entrou na
+    // Black" mostra 98120-7048, mas está errado.
     whatsapp: "5562981207040",
     whatsappExibicao: "(62) 98120-7040",
     instagram: "vr.moreira",
